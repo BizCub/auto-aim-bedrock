@@ -1,0 +1,5 @@
+pack.name=Auto Aim Resources ${version}
+pack.description=Command translations for Auto Aim.
+commands.auto_aiming.description=Choose whether arrows can target you
+commands.auto_aiming.targetable.off.success=Arrows no longer target you.
+commands.auto_aiming.targetable.on.success=Arrows can target you again.

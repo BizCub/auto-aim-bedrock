@@ -1,0 +1,5 @@
+pack.name=Ресурсы Auto Aim ${version}
+pack.description=Переводы команд Auto Aim.
+commands.auto_aiming.description=Настроить наведение стрел на себя
+commands.auto_aiming.targetable.off.success=Наведение стрел на вас отключено.
+commands.auto_aiming.targetable.on.success=Наведение стрел на вас включено.
