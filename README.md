@@ -1,20 +1,12 @@
 # Auto Aim for Minecraft Bedrock
 
-Arrows curve toward nearby targets in flight. Aim a little to the side of a mob and watch the arrow bend toward it. The arrow still has to hit its target to deal damage.
+Arrows fired by players curve toward nearby targets in flight. Aim a little to the side of a mob and watch the arrow bend toward it. The arrow still has to hit its target to deal damage.
 
-<!-- ![An arrow curving toward a mob after a slightly off-center shot](docs/auto-aim.gif) -->
-
-## Installation
-
-1. Download the `.mcaddon` file from [GitHub Releases](https://github.com/BizCub/auto-aim-bedrock/releases).
-2. Open the file with Minecraft and wait for both packs to import.
-3. In your world settings, activate **Auto Aim** under **Behavior Packs**. The linked resource pack provides the menu translations.
-
-The add-on targets Minecraft Bedrock 1.21.100 and later. It uses stable scripting APIs. No experimental features or cheats are required.
+![Auto Aim in Minecraft Bedrock](https://i.postimg.cc/d1RdHgGG/2026-12-22-10-29-37.gif)
 
 ## Settings
 
-Enter `/autoaim` in chat, adjust the settings, then select **Save settings**. The menu is available in English and Russian.
+Enter `/autoaim` in chat, adjust the settings, then select **Save settings**.
 
 | Setting | Who can change it | Default | Effect |
 | --- | --- | --- | --- |
