@@ -1,5 +1,11 @@
 pack.name=Auto Aim Resources ${version}
 pack.description=Command translations for Auto Aim.
-commands.auto_aiming.description=Choose whether arrows can target you
-commands.auto_aiming.targetable.off.success=Arrows no longer target you.
-commands.auto_aiming.targetable.on.success=Arrows can target you again.
+commands.auto_aiming.description=Open Auto Aim settings
+auto_aiming.menu.title=Auto Aim
+auto_aiming.menu.personal=Personal settings
+auto_aiming.menu.targetable=Allow arrows to target me
+auto_aiming.menu.world=World settings
+auto_aiming.menu.range=Target acquisition range (blocks)
+auto_aiming.menu.deviation=Maximum deviation (blocks)
+auto_aiming.menu.error=Could not open or save settings. Please try again.
+auto_aiming.menu.save=Save settings

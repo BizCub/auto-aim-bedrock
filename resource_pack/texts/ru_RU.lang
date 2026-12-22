@@ -1,5 +1,11 @@
 pack.name=Ресурсы Auto Aim ${version}
 pack.description=Переводы команд Auto Aim.
-commands.auto_aiming.description=Настроить наведение стрел на себя
-commands.auto_aiming.targetable.off.success=Наведение стрел на вас отключено.
-commands.auto_aiming.targetable.on.success=Наведение стрел на вас включено.
+commands.auto_aiming.description=Открыть настройки автоприцеливания
+auto_aiming.menu.title=Auto Aim
+auto_aiming.menu.personal=Личные настройки
+auto_aiming.menu.targetable=Разрешить наведение стрел на меня
+auto_aiming.menu.world=Настройки мира
+auto_aiming.menu.range=Дальность захвата цели (блоки)
+auto_aiming.menu.deviation=Допустимый промах (блоки)
+auto_aiming.menu.error=Не удалось открыть или сохранить настройки. Попробуйте ещё раз.
+auto_aiming.menu.save=Сохранить настройки
