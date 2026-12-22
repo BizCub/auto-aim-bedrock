@@ -1,10 +1,6 @@
 {
-  "extends": "../../bedrock-builder/bedrock.json",
-  "compilerOptions": {
-    "paths": {
-      "@minecraft/server": ["../../bedrock-builder/node_modules/minecraft-server-2-1"],
-      "@minecraft/server-ui": ["../../bedrock-builder/node_modules/minecraft-server-ui-2-0"]
-    }
-  },
-  "include": ["scripts/**/*.ts"]
+  "extends": "./.bedrock/tsconfig.json",
+  "include": [
+    "scripts/**/*.ts"
+  ]
 }
