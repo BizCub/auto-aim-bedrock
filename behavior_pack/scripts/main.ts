@@ -99,7 +99,7 @@ function length(v: Vector3) {
     return Math.hypot(v.x, v.y, v.z);
 }
 
-function findTarget(arrow: Entity, direction: Vector3, targetRange: number, maxDeviation: number, lock?: Lock) {
+function findTarget(arrow: Entity, owner: Player, direction: Vector3, targetRange: number, maxDeviation: number, lock?: Lock) {
     const location = arrow.location;
     const candidates = lock ? [lock.target] : arrow.dimension.getEntities({
         location,
@@ -107,15 +107,14 @@ function findTarget(arrow: Entity, direction: Vector3, targetRange: number, maxD
         excludeTags: [exclusionTag],
         excludeTypes: ["minecraft:arrow", "minecraft:item", "minecraft:xp_orb", "minecraft:armor_stand"]
     });
-    const owner = arrow.getComponent("minecraft:projectile")?.owner;
     let best: { target: Entity; aim: Vector3; distance: number } | undefined;
     for (const target of candidates) {
-        if (!target.isValid || target.id === owner?.id || target.hasTag(exclusionTag)) continue;
+        if (!target.isValid || target.id === owner.id || target.hasTag(exclusionTag)) continue;
         if (target.dimension.id !== arrow.dimension.id || (target.getComponent("minecraft:health")?.currentValue ?? 0) <= 0) continue;
         if (target instanceof Player) {
             const mode = target.getGameMode();
             if (mode === GameMode.Creative || mode === GameMode.Spectator) continue;
-            if (owner instanceof Player && !world.gameRules.pvp) continue;
+            if (!world.gameRules.pvp) continue;
         }
         const point = target.location;
         point.y += (target.getHeadLocation().y - point.y) * 0.65;
@@ -142,6 +141,11 @@ system.runInterval(() => {
             arrows.delete(arrow);
             continue;
         }
+        const owner = arrow.getComponent("minecraft:projectile")?.owner;
+        if (!(owner instanceof Player) || !owner.isValid) {
+            arrows.delete(arrow);
+            continue;
+        }
         const velocity = arrow.getVelocity();
         const speed = length(velocity);
         if (speed < 0.01) {
@@ -149,7 +153,7 @@ system.runInterval(() => {
             continue;
         }
         const direction = scale(velocity, 1 / speed);
-        const hit = findTarget(arrow, direction, targetRange, maxDeviation, lock);
+        const hit = findTarget(arrow, owner, direction, targetRange, maxDeviation, lock);
         if (!hit) {
             if (lock) arrows.delete(arrow);
             continue;
