@@ -5,7 +5,7 @@
     "BizCub"
   ],
   "githubRepository": "BizCub/auto-aim-bedrock",
-  "curseforgeProjectId": null,
+  "curseforgeProjectId": 1896591,
   "dependencies": {
     "@minecraft/server": "2.1.0",
     "@minecraft/server-ui": "2.0.0"
