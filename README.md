@@ -2,6 +2,8 @@
 
 Arrows fired by players curve toward nearby targets in flight. Aim a little to the side of a mob and watch the arrow bend toward it. The arrow still has to hit its target to deal damage.
 
+> **Achievement friendly.** Auto Aim works without cheats and keeps achievements enabled in eligible Survival worlds.
+
 ![Auto Aim in Minecraft Bedrock](https://i.postimg.cc/d1RdHgGG/2026-12-22-10-29-37.gif)
 
 ## Settings
