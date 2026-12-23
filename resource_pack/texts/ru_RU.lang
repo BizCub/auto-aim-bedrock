@@ -1,4 +1,4 @@
-pack.name=Ресурсы Auto Aim ${version}
+pack.name=Ресурсы Auto Aim
 pack.description=Переводы команд Auto Aim.
 commands.auto_aiming.description=Открыть настройки автоприцеливания
 auto_aiming.menu.title=Auto Aim
