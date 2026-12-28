@@ -13,6 +13,6 @@
     "@bizcub/bedrock-builder": "0.1.x"
   },
   "allowScripts": {
-    "@bizcub/bedrock-builder@0.1.3": true
+    "@bizcub/bedrock-builder": true
   }
 }
