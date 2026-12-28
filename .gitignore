@@ -2,3 +2,4 @@
 /libs/
 /CHANGELOG.md
 .bedrock/
+/node_modules/

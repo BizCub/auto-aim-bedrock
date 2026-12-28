@@ -1,0 +1,18 @@
+{
+  "name": "auto-aim-bedrock",
+  "private": true,
+  "scripts": {
+    "build": "bb build",
+    "watch": "bb watch",
+    "compatibility": "bb compatibility",
+    "release": "bb publish",
+    "release:github": "bb publish-github",
+    "release:curseforge": "bb publish-curseforge"
+  },
+  "devDependencies": {
+    "@bizcub/bedrock-builder": "0.1.x"
+  },
+  "allowScripts": {
+    "@bizcub/bedrock-builder@0.1.2": true
+  }
+}
